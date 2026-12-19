@@ -1,0 +1,27 @@
+# Credenziali SMTP: non versionare mai
+smtp.env
+
+# Log degli invii e file di stato
+inviate.txt
+errori.txt
+*.log
+
+# Dati personali
+cv.pdf
+*.pdf
+agenzie.csv
+lista_aziende.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor e sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
